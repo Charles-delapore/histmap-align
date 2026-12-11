@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "histmap-align"
+version = "0.1.0"
+description = "MIT-licensed 3D alignment pipeline for historical maps, textual annotations, and gazetteers"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Charles-delapore", email = "274112562+Charles-delapore@users.noreply.github.com"}
+]
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+geo = [
+    "scipy>=1.10",
+    "shapely>=2.0",
+    "geopandas>=0.14",
+    "pyproj>=3.5",
+    "Pillow>=10.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
