@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "合成北县（旧制）",
+        "start_year": 1500,
+        "end_year": 1640,
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[9.95, 20.26], [10.85, 20.26], [10.85, 20.55], [9.95, 20.55], [9.95, 20.26]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "合成新置北县",
+        "start_year": 1641,
+        "end_year": 1850,
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[9.95, 20.26], [10.85, 20.26], [10.85, 20.55], [9.95, 20.55], [9.95, 20.26]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "合成南县",
+        "start_year": 1500,
+        "end_year": 1850,
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[9.95, 19.98], [10.85, 19.98], [10.85, 20.26], [9.95, 20.26], [9.95, 19.98]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "合成东置监区",
+        "start_year": 1600,
+        "end_year": 1750,
+        "source": "synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[10.50, 20.05], [10.85, 20.05], [10.85, 20.48], [10.50, 20.48], [10.50, 20.05]]]
+      }
+    }
+  ]
+}
